@@ -6,3 +6,5 @@ Ngưỡng thanh toán Facebook là một thuật ngữ được sử dụng đ�
 Mức độ uy tín của tài khoản sẽ ảnh hưởng đến ngưỡng thanh toán Facebook, tức là tài khoản càng uy tín thì ngưỡng càng cao. Ban đầu, ngưỡng thanh toán có thể được đặt ở một mức thấp. Sau mỗi chu kỳ thanh toán thành công, bạn có thể tăng ngưỡng lên một mức mới.
 
 Ví dụ, ban đầu ngưỡng thanh toán có thể là 50.000 đồng. Sau khi bạn thanh toán thành công ba lần với mỗi lần thanh toán là 50.000 đồng, bạn có thể yêu cầu tăng ngưỡng lên 70.000 đồng để có thể chạy quảng cáo với ngưỡng cao hơn trong tương lai.
+
+Xem thêm bài viết tại đây: [Ngưỡng thanh toán Facebook](https://miccreative.vn/nguong-thanh-toan-facebook/)

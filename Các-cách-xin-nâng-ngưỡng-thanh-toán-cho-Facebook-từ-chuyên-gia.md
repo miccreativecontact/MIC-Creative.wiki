@@ -1,0 +1,1 @@
+Trong lĩnh vực quảng cáo trực tuyến, các ngưỡng thanh toán Facebook là một khái niệm quan trọng nhưng vẫn chưa được nhiều người biết đến. Trong bài viết này, [MIC CREATIVE](https://miccreative.vn/) sẽ chia sẻ những thông tin hữu ích giúp bạn hiểu rõ hơn về các [ngưỡng thanh toán Facebook](https://miccreative.vn/nguong-thanh-toan-facebook/).

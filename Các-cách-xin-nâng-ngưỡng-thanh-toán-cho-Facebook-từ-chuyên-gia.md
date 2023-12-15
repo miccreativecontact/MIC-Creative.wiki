@@ -7,4 +7,4 @@ Mức độ uy tín của tài khoản sẽ ảnh hưởng đến ngưỡng than
 
 Ví dụ, ban đầu ngưỡng thanh toán có thể là 50.000 đồng. Sau khi bạn thanh toán thành công ba lần với mỗi lần thanh toán là 50.000 đồng, bạn có thể yêu cầu tăng ngưỡng lên 70.000 đồng để có thể chạy quảng cáo với ngưỡng cao hơn trong tương lai.
 
-Xem thêm bài viết tại đây: [Ngưỡng thanh toán Facebook](https://miccreative.vn/nguong-thanh-toan-facebook/)
+Xem thêm bài viết trên Tinh Tế tại đây: [Các ngưỡng thanh toán Facebook](https://tinhte.vn/thread/cac-nguong-facebook-thanh-toan-nhu-the-nao-loi-ich-va-ung-dung-ra-sao.3747875/)

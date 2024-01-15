@@ -1,0 +1,2 @@
+Báo Tuổi Trẻ là trang báo điện tử uy tín hàng đầu tại Việt Nam với hàng triệu lượt truy cập mỗi ngày. Quảng cáo trên báo Tuổi Trẻ Online là giải pháp hiệu quả để quảng bá thương hiệu và tăng doanh số bán hàng. 
+Hãy cùng [MIC Creative](https://miccreative.vn/) tìm hiểu thông tin về bảng giá [quảng cáo trên báo Tuổi Trẻ Online](https://miccreative.vn/quang-cao-bao-tuoi-tre/) cập nhật mới nhất để có mức phân bổ ngân sách và chi phí Marketing hợp lý nhất.

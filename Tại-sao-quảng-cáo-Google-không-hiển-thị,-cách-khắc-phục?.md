@@ -1,0 +1,3 @@
+Chạy quảng cáo Google hiển thị là một phương pháp tiếp cận khách hàng tiềm năng hiệu quả thông qua các kết quả tìm kiếm, trang web đối tác, ứng dụng di động và nhiều nền tảng khác. Tuy nhiên hiện nay cũng có rất nhiều nguyên nhân khiến quảng cáo đủ điều kiện nhưng không hiển thị trên công cụ tìm kiếm. 
+
+Vậy hãy để [MIC CREATIVE](https://miccreative.vn/) bật mí cho bạn lí do [tại sao quảng cáo Google không hiển th](https://miccreative.vn/tai-sao-quang-cao-google-khong-hien-thi/)ị và cách khắc phục chúng ngay dưới bài viết này!

@@ -1,0 +1,2 @@
+Mục tiêu marketing là gì? Hiện nay, các doanh nghiệp đang áp dụng nhiều phương pháp Marketing khác nhau cho các sản phẩm và dịch vụ của mình. Bên cạnh việc sử dụng nhiều nguồn lực cho các hoạt động Marketing, doanh nghiệp cũng xác định rõ ràng mục tiêu Marketing cho từng hoạt động và kế hoạch. Hãy cùng [MIC CREATIVE](https://miccreative.vn/) khám phá thêm về [mục tiêu của Marketing](https://miccreative.vn/cach-xac-dinh-muc-tieu-cua-marketing/) trong bài viết sau nhé!
+Đọc thêm: https://miccreative.vn/cach-xac-dinh-muc-tieu-cua-marketing/

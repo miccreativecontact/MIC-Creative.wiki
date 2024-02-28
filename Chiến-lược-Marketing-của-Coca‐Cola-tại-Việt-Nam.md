@@ -1,0 +1,4 @@
+Coca Cola là thương hiệu đồ uống đứng đầu thế giới về lượng tiêu thụ sản phẩm, điều này cũng góp phần lớn trong việc tăng doanh thu cho “ông lớn” ngành nước giải khát. Để đạt được vị thế hàng đầu hiện nay, Coca-Cola đã áp dụng nhiều chiến lược marketing khác nhau từ những chiến dịch quảng cáo độc đáo, đến đa dạng hóa sản phẩm và mang đến những trải nghiệm thú vị cho người tiêu dùng. 
+
+Hãy cùng [MIC CREATIVE](https://miccreative.vn/) tìm hiểu về những [chiến lược marketing của Coca-Cola tại Việt Nam](https://miccreative.vn/chien-luoc-marketing-cua-coca-cola-tai-viet-nam/) và cách thức giúp cho thương hiệu này trở nên phổ biến và được yêu mến trên thị trường đồ uống Việt Nam.
+Đọc thêm: https://miccreative.vn/chien-luoc-marketing-cua-coca-cola-tai-viet-nam/

@@ -1,0 +1,4 @@
+Cái tên OMO có lẽ đã không còn xa lạ trong tâm trí của cộng đồng người tiêu dùng Việt Nam, được biết đến là một thương hiệu bột giặt phổ biến và lâu đời trên thị trường. Để có thể để lại những ấn tượng trong tâm trí người tiêu dùng như vậy không thể không kể đến sự thành công trong các chiến dịch PR của thương hiệu này.
+
+Trong bài viết này, [MIC CREATIVE](https://miccreative.vn/) sẽ cùng bạn điểm qua 5 [chiến dịch PR của OMO](https://miccreative.vn/chien-dich-pr-cua-omo/) nổi tiếng nhất tại thị trường Việt Nam.
+Xem thêm: [Tổng hợp Top 5 chiến dịch PR của OMO tại thị trường Việt Nam](https://miccreative.vn/chien-dich-pr-cua-omo/)

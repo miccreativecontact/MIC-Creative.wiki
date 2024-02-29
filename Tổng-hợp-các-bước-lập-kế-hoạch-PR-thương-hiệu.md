@@ -1,0 +1,4 @@
+Việc lập kế hoạch truyền thông thương hiệu không chỉ là bước chuẩn bị đầu tiên mà còn là cơ sở quan trọng để xác định mục tiêu, chiến lược và các hoạt động cụ thể nhằm đạt được mục tiêu đề ra. Hiệu quả của chiến dịch truyền thông chính là kết quả của việc lập kế hoạch PR thương hiệu kỹ lưỡng và chặt chẽ từ ban đầu.
+
+Trong bài viết này, [MIC Creative](https://miccreative.vn/) muốn chia sẻ với bạn [các bước lập kế hoạch PR](https://miccreative.vn/cac-buoc-lap-ke-hoach-pr-thuong-hieu/) thương hiệu, giúp doanh nghiệp phát triển chiến lược riêng biệt và phù hợp với bối cảnh kinh doanh cụ thể của họ.
+Đọc thêm: https://miccreative.vn/cac-buoc-lap-ke-hoach-pr-thuong-hieu/

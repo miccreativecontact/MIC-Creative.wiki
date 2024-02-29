@@ -1,0 +1,2 @@
+Content sự kiện là một công cụ hiệu quả để tăng uy tín, thương hiệu và khả năng tiếp cận của một tổ chức hay cá nhân. Tuy nhiên, để viết bài truyền thông sự kiện chuyên nghiệp và chuẩn báo chí lại không phải điều dễ dàng mà ai cũng có thể làm được. Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ hướng dẫn bạn [cách viết bài truyền thông sự kiện](https://miccreative.vn/cach-viet-bai-pr-su-kien/) chuyên nghiệp chuẩn báo chí nhất.
+Đọc thêm: https://miccreative.vn/cach-viet-bai-pr-su-kien/

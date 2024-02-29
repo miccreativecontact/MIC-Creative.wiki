@@ -1,0 +1,2 @@
+Với sự phát triển vượt bậc của công nghệ hiện nay, quản lý bán hàng ngày càng đòi hỏi các doanh nghiệp phải sử dụng các mô hình và công cụ tiên tiến để cải thiện quy trình và nâng cao hiệu quả. Một trong những mô hình thiết yếu được áp dụng rộng rãi trong nhiều lĩnh vực là [mô hình ERD quản lý bán hàng](https://miccreative.vn/xay-dung-mo-hinh-erd-quan-ly-ban-hang-hieu-qua/). Hãy cùng [MIC Creative](https://miccreative.vn/)  tìm hiểu qua bài viết này!
+Đọc thêm: https://miccreative.vn/xay-dung-mo-hinh-erd-quan-ly-ban-hang-hieu-qua/

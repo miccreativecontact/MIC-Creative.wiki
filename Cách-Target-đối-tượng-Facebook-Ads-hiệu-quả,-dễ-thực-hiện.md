@@ -1,0 +1,2 @@
+Xác định đúng đối tượng mục tiêu là chìa khóa thành công cho mọi chiến dịch quảng cáo. Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ hướng dẫn bạn [cách target đối tượng trong Facebook Ads](https://miccreative.vn/target-doi-tuong-facebook-ads/) kèm theo ví dụ minh hoạ dễ hiểu. Cùng khám phá ngay thôi!
+https://miccreative.vn/target-doi-tuong-facebook-ads/

@@ -1,0 +1,2 @@
+Tối ưu hóa quảng cáo Facebook không chỉ giúp tăng doanh thu mà còn là cách hiệu quả để xây dựng thương hiệu và gắn kết khách hàng. Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ chia sẻ 9 [cách tối ưu chiến dịch quảng cáo](https://miccreative.vn/toi-uu-quang-cao-facebook/) giúp bạn đạt được hiệu quả cao nhất.
+https://miccreative.vn/toi-uu-quang-cao-facebook/

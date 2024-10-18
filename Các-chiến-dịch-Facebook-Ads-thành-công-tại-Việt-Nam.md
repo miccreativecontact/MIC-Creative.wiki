@@ -1,0 +1,2 @@
+Với hơn 2,38 tỷ người dùng hàng tháng, Facebook là nền tảng quảng cáo hàng đầu để doanh nghiệp tiếp cận khách hàng mục tiêu. Cùng [MIC Creative](https://miccreative.vn/) khám phá [các chiến dịch Facebook Ads thành công](https://miccreative.vn/chien-dich-facebook-ads-thanh-cong/) của những thương hiệu hàng đầu Việt Nam!
+https://miccreative.vn/chien-dich-facebook-ads-thanh-cong/
